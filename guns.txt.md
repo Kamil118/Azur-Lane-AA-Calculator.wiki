@@ -1,8 +1,8 @@
 guns.txt file is formated this way:
 
-`<Number of guns on the list>
+    <Number of guns on the list>
 
-<line of break>
+    <line of break>
 
     <Name of the gun>
 
@@ -26,7 +26,6 @@ guns.txt file is formated this way:
 
     <Range of the gun>
 
-<line of break>
+    <line of break>
 
-....
-`
+    <etc>
