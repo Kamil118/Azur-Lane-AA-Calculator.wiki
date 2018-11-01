@@ -14,7 +14,7 @@ guns.txt file is formated this way:
 
     <Range of the gun>
 
-<line of break>
+    <line of break>
 
     <name of the gun>
 
